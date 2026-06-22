@@ -1,0 +1,32 @@
+dependencies:
+  - from: P01
+    to: P07
+    relationship: cleaned healthcare Parquet data feeds AI agent
+    strength: strong
+
+  - from: P05
+    to: P06
+    relationship: SQL and warehouse thinking supports BI dashboard design
+    strength: medium
+
+  - from: P02
+    to: P06
+    relationship: retail EDA dashboard storytelling supports BI presentation style
+    strength: medium
+
+  - from: P03
+    to: P04
+    relationship: explainable ML and SHAP practice shared across predictive projects
+    strength: medium
+
+  - from: P08
+    to:
+      - P01
+      - P02
+      - P03
+      - P04
+      - P05
+      - P06
+      - P07
+    relationship: meta-layer connecting all portfolio projects
+    strength: strong

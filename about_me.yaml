@@ -1,0 +1,21 @@
+profile:
+  name: Artur Melnyk
+  target_role: Applied Data Analyst / Applied Data Scientist
+  location: Germany
+  languages:
+    english: C1
+    german: B1 actively improving
+    ukrainian: native
+    russian: native
+
+identity:
+  core_positioning:
+    - business analytics
+    - applied machine learning
+    - explainable AI
+    - deployment-oriented portfolio
+    - systems thinking
+
+portfolio_philosophy:
+  principle: "Clarity through simplicity, flow through precision"
+  concept: "About Me as a relational portfolio map"

@@ -1,0 +1,123 @@
+projects:
+  - id: P01
+    name: Healthcare Data Cleaning
+    folder: projects/01_healthcare_data_cleaning
+    role: upstream data foundation
+    tools:
+      - Python
+      - Pandas
+      - Parquet
+      - data validation
+    skills:
+      - data cleaning
+      - referential integrity
+      - healthcare data preparation
+    connects_to:
+      - P07
+
+  - id: P02
+    name: Online Retail EDA
+    folder: projects/02_online_retail_eda
+    role: business analytics and Tableau storytelling
+    tools:
+      - Python
+      - Excel
+      - Tableau
+    skills:
+      - exploratory analysis
+      - customer analytics
+      - return analysis
+      - dashboard storytelling
+
+  - id: P03
+    name: Hydraulic System Analysis
+    folder: projects/03_hydraulic_condition_monitoring
+    role: industrial predictive maintenance
+    tools:
+      - Python
+      - XGBoost
+      - SHAP
+      - Streamlit
+    skills:
+      - feature engineering
+      - predictive maintenance
+      - explainable ML
+      - deployment
+
+  - id: P04
+    name: Market Mood Forecasting
+    folder: projects/04_market_mood_forecasting
+    role: leakage-safe financial ML
+    tools:
+      - Python
+      - Logistic Regression
+      - SHAP
+      - Gradio
+      - Hugging Face
+    skills:
+      - time-series features
+      - walk-forward validation
+      - event-risk engineering
+      - model explainability
+
+  - id: P05
+    name: MySQL Freight Database
+    folder: projects/05_mysql_freight_database
+    role: SQL warehouse and operational KPI architecture
+    tools:
+      - MySQL
+      - SQL
+      - Tableau
+    skills:
+      - star schema
+      - KPI analysis
+      - ETL thinking
+      - warehouse design
+
+  - id: P06
+    name: Telecom BI Dashboard
+    folder: projects/06_telecom_bi_dashboard
+    role: BI and churn analytics
+    tools:
+      - Tableau
+      - Excel
+      - Python
+    skills:
+      - churn metrics
+      - segmentation
+      - dashboard design
+      - retention analytics
+
+  - id: P07
+    name: Medical Insight Explorer
+    folder: projects/07_medical_insight_agent
+    role: healthcare analytics AI agent
+    tools:
+      - Python
+      - Pandas
+      - LangGraph
+      - Gradio
+      - Plotly
+      - Hugging Face
+    skills:
+      - deterministic analytics
+      - controlled routing
+      - bilingual UX
+      - healthcare-safe explanation
+    consumes_from:
+      - P01
+
+  - id: P08
+    name: About Me Relational Portfolio
+    folder: projects/08_about_me_relational_portfolio
+    role: relational portfolio architecture and systems integration
+    tools:
+      - Markdown
+      - YAML
+      - diagrams
+      - GitHub
+    skills:
+      - systems thinking
+      - portfolio architecture
+      - relationship mapping
+      - technical storytelling

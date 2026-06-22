@@ -1,0 +1,26 @@
+portfolio_system:
+  name: About Me Relational Portfolio
+  purpose: Connect education, work experience, technical capabilities, projects, and evidence into one coherent portfolio architecture.
+
+main_layers:
+  - about_me
+  - education
+  - work_experience
+  - projects
+  - system
+  - assets
+
+core_flow:
+  - education
+  - work_experience
+  - project_execution
+  - deployment
+  - portfolio_integration
+
+strongest_signals:
+  - industrial_predictive_maintenance
+  - healthcare_ai_agent
+  - sql_data_warehouse
+  - explainable_ml
+  - bilingual_presentation
+  - portfolio_system_design

@@ -1,0 +1,34 @@
+lineage:
+  name: Healthcare Cleaning to Medical Insight Explorer
+  source_project: P01
+  target_project: P07
+
+flow:
+  - step: raw_kaggle_csv
+    description: Raw healthcare claims data loaded in Healthcare Data Cleaning project
+
+  - step: cleaning
+    description: Missing values, date parsing, data type alignment, and outlier handling
+
+  - step: validation
+    description: BeneID alignment, schema consistency, and referential integrity checks
+
+  - step: parquet_export
+    description: Cleaned validated datasets exported locally as Parquet files
+
+  - step: ai_agent_loader
+    description: Medical Insight Explorer loads cleaned Parquet tables
+
+  - step: deterministic_analytics
+    description: Pandas analytics engine computes healthcare metrics before explanation
+
+  - step: langgraph_workflow
+    description: LangGraph coordinates normalize, route, compute, respond, and visualize steps
+
+  - step: gradio_huggingface_interface
+    description: User receives bilingual analytical response and optional Plotly chart
+
+principle:
+  - compute_first
+  - explain_second
+  - no_unsupported_medical_claims
