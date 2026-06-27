@@ -51,7 +51,7 @@ Each project follows the industrial-digital lifecycle:
 | Data Infrastructure Core     | MySQL Freight Transportation Database    | ERP & Supply Chain Systems           | Structuring relational industrial data                    |
 | AI Reasoning Layer           | Medical Insight Explorer Agent           | Applied Industrial AI                | Automated analytical reasoning and report generation      |
 | Meta-Knowledge Layer         | About Me – Relational Portfolio Map      | Digital Twin of the Analyst          | Integration of knowledge domains and competencies         |
-| Decision Communication Layer | Executive Presentations & Technical Docs | BI / Management Dashboards           | Translating technical intelligence for decision-makers    |
+| Decision Communication Layer | Telecom Churn BI Dashboard | BI / Management Dashboards           | Translating technical intelligence for decision-makers    |
 
 ---
 
