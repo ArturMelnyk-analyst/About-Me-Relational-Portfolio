@@ -170,7 +170,7 @@ This program strengthened:
 
 * market-oriented reasoning,
 
-\* and strategic interpretation.
+* and strategic interpretation.
 
 
 

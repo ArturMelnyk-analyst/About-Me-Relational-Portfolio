@@ -69,7 +69,7 @@ My 2025–2026 project ecosystem constitutes a full training & optimization pipe
 •	Logistics SQL Database Design
 •	Churn BI Dashboard
 •	Medical Insight Explorer (LLM over structured data)
-•	Industrial-Digital Portfolio Manifesto
+•	Online Retail EDA
 •	About Me — Relational Knowledge Graph
 These projects act as:
 •	hyperparameter tuning (skill refinement)
